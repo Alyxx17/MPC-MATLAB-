@@ -6,11 +6,9 @@
   
 [基于MATLAB的三体船减摇控制](#基于MATLAB的三体船减摇控制)  
 
-[参考](#参考)  
-
 
 ## 📄 无约束MPC控制的基本原理  
-鉴于此内容已在个人博客发布过，不再赘述，请参考：https://alyxx17.github.io/posts/%E6%97%A0%E7%BA%A6%E6%9D%9FMPC%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%86/  
+鉴于此处不方便渲染数学公式，请参考个人博客：https://alyxx17.github.io/posts/%E6%97%A0%E7%BA%A6%E6%9D%9FMPC%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%86/  
 
 
 ## 🚢基于MATLAB的三体船减摇控制
