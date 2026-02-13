@@ -30,3 +30,7 @@ $C_\phi = 3.2e5$;    横摇恢复力矩系数 [N·m/rad]
 
 为了体现MPC的优势，分别对比了与开环控制和PID控制的效果。
 
+![有前馈的MPC](MPC with feed-forward.PNG)  
+
+
+![无前馈的MPC](MPC without feed-forward.PNG)
