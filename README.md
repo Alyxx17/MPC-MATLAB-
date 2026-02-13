@@ -1,4 +1,4 @@
-<img width="1920" height="940" alt="MPC without feed-forward" src="https://github.com/user-attachments/assets/7a3fa5e0-2ab8-4158-9e82-75548f439117" /># MPC控制入门
+# MPC控制入门
 本项目将介绍无约束MPC控制的基本原理并附带一个matlab仿真，非常适合入门。
  
 ## 📄 无约束MPC控制的基本原理  
