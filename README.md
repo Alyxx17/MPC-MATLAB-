@@ -1,4 +1,4 @@
-# MPC控制入门
+<img width="1920" height="940" alt="MPC without feed-forward" src="https://github.com/user-attachments/assets/7a3fa5e0-2ab8-4158-9e82-75548f439117" /># MPC控制入门
 本项目将介绍无约束MPC控制的基本原理并附带一个matlab仿真，非常适合入门。
  
 ## 📄 无约束MPC控制的基本原理  
@@ -28,13 +28,15 @@ $C_\phi = 3.2e5$;    横摇恢复力矩系数 [N·m/rad]
 
 **对比与结果**
 
+
+
 为了体现MPC的优势，分别对比了与开环控制和PID控制的效果。  
 
 第一张图是有前馈的MPC,第二张图是无前馈的MPC。
 
-![有前馈的MPC](Simulation Image/MPC with feed-forward.PNG)  
+<img width="1920" height="941" alt="MPC with feed-forward" src="https://github.com/user-attachments/assets/92afb651-5e55-460f-9381-2fa6aebd826c" />
 
 
-![无前馈的MPC](Simulation Image/MPC without feed-forward.PNG)  
+<img width="1920" height="940" alt="MPC without feed-forward" src="https://github.com/user-attachments/assets/87f7be8f-0ead-4481-8b8a-d9d869eefea1" />  
 
 
